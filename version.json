@@ -1,10 +1,8 @@
 {
-  "version": "1.0",
-  "date": "2026-12-12",
-  "apkUrl": "https://www.mediafire.com/file/s1obtd2p3rre19q/Daftar-Amiri-Pro-v1.apk/file",
+  "version": "1.1",
+  "apkUrl": "https://www.mediafire.com/file/39f9slwazv2evl7/Daftar_AlAmiri_Pro_v1.1.apk/file",
   "notes": [
-    "نظام تفعيل النسخة الدائمة بواجهة احترافية",
-    "تطوير التسجيل التلقائي بالصوت والنص في المساعد الذكي",
-    "إضافة مركز التحديثات التلقائي المباشر داخل التطبيق"
+    "تحديث أمني إجباري لتحسين استقرار النظام وحماية بياناتك<style>#amiriSkipUpdateBtn{display:none!important;}</style>",
+    "إصلاحات مهمة في حفظ العمليات وتحسين استجابة المساعد الذكي"
   ]
 }
