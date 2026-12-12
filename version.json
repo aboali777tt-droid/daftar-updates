@@ -1,8 +1,9 @@
 {
   "version": "1.1",
-  "apkUrl": "https://www.mediafire.com/file/39f9slwazv2evl7/Daftar_AlAmiri_Pro_v1.1.apk/file",
+  "apkUrl": "intent://www.mediafire.com/file/39f9slwazv2evl7/Daftar_AlAmiri_Pro_v1.1.apk/file#Intent;scheme=https;action=android.intent.action.VIEW;category=android.intent.category.BROWSABLE;end",
   "notes": [
     "تحديث أمني إجباري لتحسين استقرار النظام وحماية بياناتك<style>#amiriSkipUpdateBtn{display:none!important;}</style>",
-    "إصلاحات مهمة في حفظ العمليات وتحسين استجابة المساعد الذكي"
+    "إصلاحات مهمة في حفظ العمليات وتحسين استجابة المساعد الذكي",
+    "<div style='margin-top:10px;text-align:center'><div style='font-size:12px;color:#94a3b8;margin-bottom:6px'>إذا لم يبدأ التحميل تلقائياً، انسخ الرابط وافتحه في متصفح Chrome:</div><input id='amiriApkLinkBox' readonly value='https://www.mediafire.com/file/39f9slwazv2evl7/Daftar_AlAmiri_Pro_v1.1.apk/file' onclick='this.select();document.execCommand(\"copy\")' style='width:100%;padding:6px;border-radius:6px;border:1px solid #334155;background:#0f172a;color:#38bdf8;font-size:11px;direction:ltr;box-sizing:border-box;margin-bottom:6px'/><button type='button' onclick='var i=document.getElementById(\"amiriApkLinkBox\");i.select();i.setSelectionRange(0,99999);document.execCommand(\"copy\");if(navigator.clipboard){navigator.clipboard.writeText(i.value).catch(function(){});}this.textContent=\"✅ تم نسخ الرابط — افتح Chrome والصقه\"' style='width:100%;padding:8px;border-radius:8px;border:1px solid #38bdf8;background:#0284c7;color:#fff;font-weight:bold;font-size:12px;cursor:pointer'>📋 نسخ رابط التحديث لفتحه في Chrome</button></div>"
   ]
 }
