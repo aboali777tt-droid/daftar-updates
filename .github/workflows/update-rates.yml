@@ -1,0 +1,85 @@
+name: Auto Update Exchange Rates
+
+on:
+  schedule:
+    - cron: '0 */4 * * *' # يعمل تلقائياً كل 4 ساعات
+  workflow_dispatch:      # يتيح لك التشغيل اليدوي للتجربة في أي وقت
+
+permissions:
+  contents: write
+
+jobs:
+  update-rates:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Fetch and update rates.json
+        run: |
+          node -e '
+          const fs = require("fs");
+
+          const normalizeDigits = (s) => s.replace(/[٠-٩]/g, (d) => "٠١٢٣٤٥٦٧٨٩".indexOf(d));
+          const isValid = (v, min, max) => Number.isFinite(v) && v >= min && v <= max;
+
+          function extractRate(text, marker) {
+            const idx = text.indexOf(marker);
+            if (idx === -1) return null;
+            const chunk = text.slice(idx, idx + 350);
+            const sell = chunk.match(/سعر البيع[^\d]*([\d,]+(?:\.\d+)?)/);
+            const buy  = chunk.match(/سعر الشراء[^\d]*([\d,]+(?:\.\d+)?)/);
+            const raw  = (sell && sell[1]) || (buy && buy[1]);
+            return raw ? parseFloat(raw.replace(/,/g, "")) : null;
+          }
+
+          async function run() {
+            const urls = [
+              "https://ye-rial.com/",
+              "https://r.jina.ai/https://ye-rial.com/"
+            ];
+
+            let plain = "";
+            for (const url of urls) {
+              try {
+                const res = await fetch(url, {
+                  headers: { "User-Agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36" }
+                });
+                if (!res.ok) continue;
+                const html = await res.text();
+                const cleaned = normalizeDigits(html.replace(/<[^>]+>/g, " ").replace(/\s+/g, " "));
+                if (cleaned.includes("YER-S") || cleaned.includes("سعر البيع")) {
+                  plain = cleaned;
+                  break;
+                }
+              } catch (_) {}
+            }
+
+            if (!plain) {
+              console.log("تعذر جلب الصفحة حالياً، سيتم الإبقاء على آخر أسعار محفوظة.");
+              process.exit(0);
+            }
+
+            const current = JSON.parse(fs.readFileSync("rates.json", "utf8"));
+            const usdN = extractRate(plain, "USD / YER-S");
+            const sarN = extractRate(plain, "SAR / YER-S");
+            const usdS = extractRate(plain, "USD / YER-A");
+            const sarS = extractRate(plain, "SAR / YER-A");
+
+            if (isValid(usdN, 300, 1200)) current.USD_TO_YER_N = Math.round(usdN);
+            if (isValid(sarN, 80, 350))   current.SAR_TO_YER_N = Number(sarN.toFixed(1));
+            if (isValid(usdS, 600, 5000)) current.USD_TO_YER_S = Math.round(usdS);
+            if (isValid(sarS, 150, 1500)) current.SAR_TO_YER_S = Math.round(sarS);
+
+            fs.writeFileSync("rates.json", JSON.stringify(current, null, 2) + "\n");
+            console.log("تم التحديث:", current);
+          }
+
+          run();
+          '
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git diff --quiet rates.json || (git add rates.json && git commit -m "تحديث تلقائي لأسعار الصرف" && git push)
