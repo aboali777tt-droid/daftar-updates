@@ -1,7 +1,7 @@
 {
-  "version": "1.1",
-  "versionCode": 2,
+  "version": "1.2",
+  "versionCode": 3,
   "force": false,
-  "apkUrl": "https://raw.githubusercontent.com/aboali777tt-droid/daftar-updates/main/releases/Amiri-Panel-Pro-v1.1.apk",
-  "notes": "تحديث إدارة العامري Pro v1.1\n• البحث في النسخ السحابية برقم الهاتف والاسم والبريد والمعرّف (حتى للنسخ السابقة تلقائياً)\n• إصلاح ترتيب النصوص العربية/الإنجليزية داخل بطاقات النسخ السحابية\n• إرسال كود الاستعادة المؤقت مباشرة لواتساب العميل\n• 8 قوالب إشعارات جاهزة: تذكير يوم الجمعة، الصلاة على النبي ﷺ، اهتمام بالعملاء، وأكثر\n• توضيح كلمة مرور Cloudflare Worker وحالة الحذف من السيرفر\n• ربط زر أحدث إصدار بـ Daftar Amiri Pro v2.7"
+  "apkUrl": "https://raw.githubusercontent.com/aboali777tt-droid/daftar-updates/main/releases/Amiri-Panel-Pro-v1.2.apk",
+  "notes": "تحديث إدارة العامري Pro v1.2\n• جلب أحدث إصدار ورابط وملاحظات تطبيق العملاء تلقائياً من version.json (يعرض v2.9 الآن وأي إصدار مستقبلي مباشرة دون الحاجة لتحديث اللوحة)\n• زر تحديث تلقائي بجانب شارة أحدث نسخة مرفوعة"
 }
