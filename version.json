@@ -1,5 +1,6 @@
 {
   "version": "2.9",
+  "versionCode": 29,
   "force": false,
   "apkUrl": "https://raw.githubusercontent.com/aboali777tt-droid/daftar-updates/main/releases/Daftar-Amiri-Pro-v2.9.apk",
   "downloadUrl": "https://raw.githubusercontent.com/aboali777tt-droid/daftar-updates/main/releases/Daftar-Amiri-Pro-v2.9.apk",
@@ -8,6 +9,7 @@
     "تحديد نسخ جوجل درايف بأحدث 100 نسخة فقط مع حذف الأقدم تلقائياً لتسريع التطبيق وتوفير المساحة",
     "دعم قراءة SQLite (.db / ZIP) وCSV وJSON مع عمود الوقت المنفصل لمطابقة تطبيقات «دفتر حسابات» و«سجلات وحسابات»",
     "إضافة خيار صيانة مخفي أسفل الإعدادات لمسح جميع الحسابات والعمليات بتأكيد ثلاثي (دون المساس بالتفعيل والإعدادات)",
+    "دعم اكتشاف التحديثات برقم البناء (versionCode) واستقبال الإشعارات التلقائية المجدولة من الإدارة",
     "لمستخدمي 1.1: إذا لم يستجب الزر افتح في كروم: amiri-panel.vercel.app/update.html"
   ]
 }
