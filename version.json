@@ -1,11 +1,11 @@
 {
   "version": "2.9",
-  "versionCode": 33,
+  "versionCode": 34,
   "force": false,
   "apkUrl": "https://raw.githubusercontent.com/aboali777tt-droid/daftar-updates/main/releases/Daftar-Amiri-Pro-v2.9.apk",
   "downloadUrl": "https://raw.githubusercontent.com/aboali777tt-droid/daftar-updates/main/releases/Daftar-Amiri-Pro-v2.9.apk",
   "notes": [
-    "دعم أصلي وتلقائي كامل لتطبيق «دفتر حسابات» (customers / transactions / in / out / remarks / gsm / groups / currency) مع استبعاد جداول المحذوفات والمؤقتات",
+    "إصلاح جذري لاستيراد تطبيق «دفتر حسابات» (market.db): اكتشاف عمود in كإشارة اتجاه (+1 / -1) وعمود out كمبلغ العملية الوحيد لمنع أي صف وهمي بمبلغ 1",
     "تطابق تام 100% مع تطبيق «سجلات وحسابات» (التصنيفات، العملات، التواريخ الإنجليزية الواضحة، واتجاه عليه / له)",
     "تحقق تلقائي من قطبية in/out أو +/- أو 0/1 عبر قراءة البيان العربي الفعلي + إدخال مجمّع فائق السرعة لآلاف العمليات",
     "خيار صيانة مخفي أسفل الإعدادات لمسح الكل بتأكيد ثلاثي + اكتشاف التحديثات بـ versionCode + إشعارات تلقائية مجدولة",
