@@ -1,12 +1,12 @@
 {
-  "version": "2.8",
+  "version": "2.9",
   "force": false,
-  "apkUrl": "https://raw.githubusercontent.com/aboali777tt-droid/daftar-updates/main/releases/Daftar-Amiri-Pro-v2.8.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/aboali777tt-droid/daftar-updates/main/releases/Daftar-Amiri-Pro-v2.8.apk",
+  "apkUrl": "https://raw.githubusercontent.com/aboali777tt-droid/daftar-updates/main/releases/Daftar-Amiri-Pro-v2.9.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/aboali777tt-droid/daftar-updates/main/releases/Daftar-Amiri-Pro-v2.9.apk",
   "notes": [
-    "دعم استيراد قواعد بيانات SQLite (.db / ZIP) مباشرة من تطبيقات الحسابات الأخرى مثل «سجلات وحسابات»",
-    "حماية تمنع استيراد الملفات الثنائية أو المشفّرة وتعرض معاينة دقيقة للمبالغ والعملاء قبل الدمج",
-    "شريط تنبيه وشارة ميكروفون على زر (+) للتذكير بالتسجيل الصوتي الذكي",
+    "نقل بطاقة استيراد الحسابات إلى أعلى صفحة النسخ الاحتياطي مباشرةً مع شرح مبسّط بالخطوات",
+    "تحديد نسخ جوجل درايف بأحدث 100 نسخة فقط مع حذف الأقدم تلقائياً لتسريع التطبيق وتوفير المساحة",
+    "دعم قراءة SQLite (.db / ZIP) وCSV وJSON مع عمود الوقت المنفصل لمطابقة تطبيقات «دفتر حسابات» و«سجلات وحسابات»",
     "لمستخدمي 1.1: إذا لم يستجب الزر افتح في كروم: amiri-panel.vercel.app/update.html"
   ]
 }
