@@ -1,7 +1,7 @@
 {
-  "version": "1.0",
-  "versionCode": 1,
+  "version": "1.1",
+  "versionCode": 2,
   "force": false,
-  "apkUrl": "https://raw.githubusercontent.com/aboali777tt-droid/daftar-updates/main/releases/Amiri-Panel-Pro-v1.0.apk",
-  "notes": "الإصدار الأول من إدارة العامري Pro الأصلي بلغة Kotlin\n• سرعة فائقة وحجم خفيف (1.4 MB) بدون صفحات ويب\n• تبويب مستقل للسحابة والأكواد المؤقتة ومشاركة ملفات JSON مباشرة\n• فاحص رابط APK مباشر قبل النشر\n• قوالب إشعارات سريعة + سجل إشعارات\n• قفل PIN اختياري + تحديث تلقائي مدمج من داخل التطبيق"
+  "apkUrl": "https://raw.githubusercontent.com/aboali777tt-droid/daftar-updates/main/releases/Amiri-Panel-Pro-v1.1.apk",
+  "notes": "تحديث إدارة العامري Pro v1.1\n• البحث في النسخ السحابية برقم الهاتف والاسم والبريد والمعرّف (حتى للنسخ السابقة تلقائياً)\n• إصلاح ترتيب النصوص العربية/الإنجليزية داخل بطاقات النسخ السحابية\n• إرسال كود الاستعادة المؤقت مباشرة لواتساب العميل\n• 8 قوالب إشعارات جاهزة: تذكير يوم الجمعة، الصلاة على النبي ﷺ، اهتمام بالعملاء، وأكثر\n• توضيح كلمة مرور Cloudflare Worker وحالة الحذف من السيرفر\n• ربط زر أحدث إصدار بـ Daftar Amiri Pro v2.7"
 }
