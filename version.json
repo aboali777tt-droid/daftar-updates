@@ -2,10 +2,11 @@
   "version": "2.7",
   "force": false,
   "apkUrl": "https://raw.githubusercontent.com/aboali777tt-droid/daftar-updates/main/releases/Daftar-Amiri-Pro-v2.7.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/aboali777tt-droid/daftar-updates/main/releases/Daftar-Amiri-Pro-v2.7.apk",
   "notes": [
-    "استيراد حساباتك وعملياتك من أي تطبيق آخر (Excel / CSV / JSON) بسهولة وأمان داخل صفحة النسخ الاحتياطي",
+    "استيراد حساباتك وعملياتك من أي تطبيق آخر (Excel / CSV / JSON) داخل صفحة النسخ الاحتياطي",
     "شريط تنبيه وشارة ميكروفون على زر (+) للتذكير بالضغط المطوّل للتسجيل الصوتي الذكي",
     "حفظ رقم الهاتف واسم المحل في النسخة السحابية لسرعة الاستعادة عند الفورمات",
-    "تحسينات الأداء وسرعة الاستجابة — حدّث التطبيق مباشرة بدون حذفه"
+    "لمستخدمي 1.1: إذا لم يستجب الزر افتح في كروم: amiri-panel.vercel.app/update.html"
   ]
 }
